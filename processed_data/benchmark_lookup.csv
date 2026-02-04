@@ -1,0 +1,38 @@
+benchmark,benchmark_idx
+Aider polyglot,1
+ANLI,2
+ARC-AGI,3
+ARC AI2,4
+Balrog,5
+BBH,6
+CadEval,7
+Chess Puzzles,8
+Cybench,9
+DeepResearch Bench,10
+Fiction.LiveBench,11
+FrontierMath-2025-02-28-Private,12
+FrontierMath-Tier-4-2025-07-01-Private,13
+GeoBench,14
+GPQA diamond,15
+GSM8K,16
+GSO-Bench,17
+HellaSwag,18
+LAMBADA,19
+Lech Mazur Writing,20
+MATH level 5,21
+MMLU,22
+OpenBookQA,23
+OSWorld,24
+OTIS Mock AIME 2024-2025,25
+PIQA,26
+ScienceQA,27
+SimpleBench,28
+SimpleQA Verified,29
+SWE-Bench Verified (Bash Only),30
+Terminal Bench,31
+The Agent Company,32
+TriviaQA,33
+VideoMME,34
+VPCT,35
+WeirdML,36
+Winogrande,37

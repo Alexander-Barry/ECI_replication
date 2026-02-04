@@ -1,0 +1,38 @@
+benchmark,csv_file,score_column,scale_factor,guessing_prob,n_choices,guessing_adjusted,n_observations
+ANLI,adversarial_nli_external.csv,Score,1,0.333333,3,TRUE,9
+ARC AI2,arc_ai2_external.csv,Challenge score,1,0.25,4,TRUE,49
+ARC-AGI,arc_agi_external.csv,Score,1,0,NA,FALSE,31
+Aider polyglot,aider_polyglot_external.csv,Percent correct,0.01,0,NA,FALSE,40
+BBH,bbh_external.csv,Average,1,0.25,4,TRUE,35
+Balrog,balrog_external.csv,Average progress,1,0,NA,FALSE,19
+CadEval,cad_eval_external.csv,Overall pass (%),1,0,NA,FALSE,14
+Chess Puzzles,chess_puzzles.csv,mean_score,1,0,NA,FALSE,18
+Cybench,cybench_external.csv,Unguided % Solved,1,0,NA,FALSE,16
+DeepResearch Bench,deepresearchbench_external.csv,Average score,1,0,NA,FALSE,10
+Fiction.LiveBench,fictionlivebench_external.csv,16k token score,1,0,NA,FALSE,42
+FrontierMath-2025-02-28-Private,frontiermath.csv,mean_score,1,0,NA,FALSE,47
+FrontierMath-Tier-4-2025-07-01-Private,frontiermath_tier_4.csv,mean_score,1,0,NA,FALSE,29
+GPQA diamond,gpqa_diamond.csv,mean_score,1,0.25,4,TRUE,92
+GSM8K,gsm8k_external.csv,EM,1,0,NA,FALSE,45
+GSO-Bench,gso_external.csv,Score OPT@1,1,0,NA,FALSE,18
+GeoBench,geobench_external.csv,ACW Country %,1,0,NA,FALSE,26
+HellaSwag,hella_swag_external.csv,Overall accuracy,1,0.25,4,TRUE,38
+LAMBADA,lambada_external.csv,Score,1,0,NA,FALSE,16
+Lech Mazur Writing,lech_mazur_writing_external.csv,Mean score,0.1,0,NA,FALSE,36
+MATH level 5,math_level_5.csv,mean_score,1,0,NA,FALSE,75
+MMLU,mmlu_external.csv,EM,1,0.25,4,TRUE,84
+OSWorld,os_world_external.csv,Score,0.01,0,NA,FALSE,7
+OTIS Mock AIME 2024-2025,otis_mock_aime_2024_2025.csv,mean_score,1,0,NA,FALSE,82
+OpenBookQA,open_book_qa_external.csv,Accuracy,1,0.25,4,TRUE,28
+PIQA,piqa_external.csv,Score,1,0.5,2,TRUE,34
+SWE-Bench Verified (Bash Only),swe_bench_bash.csv,% Resolved,1,0,NA,FALSE,26
+ScienceQA,science_qa_external.csv,Score,1,0.25,4,TRUE,6
+SimpleBench,simplebench_external.csv,Score (AVG@5),1,0.166667,6,TRUE,46
+SimpleQA Verified,simpleqa_verified.csv,mean_score,1,0,NA,FALSE,25
+Terminal Bench,terminalbench_external.csv,Accuracy mean,1,0,NA,FALSE,18
+The Agent Company,the_agent_company_external.csv,% Resolved,1,0,NA,FALSE,13
+TriviaQA,trivia_qa_external.csv,EM,1,0,NA,FALSE,29
+VPCT,vpct_external.csv,Correct,1,0,NA,FALSE,26
+VideoMME,video_mme_external.csv,Overall (no subtitles),1,0.25,4,TRUE,6
+WeirdML,weirdml_external.csv,Accuracy,1,0,NA,FALSE,64
+Winogrande,wino_grande_external.csv,Accuracy,1,0.5,2,TRUE,49

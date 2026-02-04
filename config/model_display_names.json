@@ -1,0 +1,13 @@
+{
+  "model_base": "Base (Bayesian)",
+  "model_beta": "Improved Beta (Bayesian)",
+  "model_bi": "Improved Normal (Bayesian)",
+  "_method_order": [
+    "Improved Beta (Bayesian)",
+    "Improved Normal (Bayesian)",
+    "Base (Bayesian)",
+    "Replication (frequentist)",
+    "Replication hierarchical (frequentist)",
+    "Epoch Results"
+  ]
+}

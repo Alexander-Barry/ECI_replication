@@ -1,0 +1,145 @@
+model,model_idx
+Baichuan 2-7B,1
+Baichuan1-7B,2
+Baichuan2-13B,3
+Cerebras-GPT-13B,4
+Claude 2,5
+Claude 2.1,6
+Claude 3 Haiku,7
+Claude 3 Opus,8
+Claude 3 Sonnet,9
+Claude 3.5 Haiku,10
+Claude 3.5 Sonnet,11
+Claude 3.5 Sonnet (October 2024),12
+Claude 3.7 Sonnet,13
+Claude Haiku 4.5,14
+Claude Instant,15
+Claude Opus 4,16
+Claude Opus 4.1,17
+Claude Opus 4.5,18
+Claude Sonnet 4,19
+Claude Sonnet 4.5,20
+DeepSeek-R1,21
+DeepSeek-R1 (May 2025),22
+DeepSeek-V2 (MoE-236B),23
+DeepSeek-V3,24
+DeepSeek-V3.1,25
+DeepSeek-V3.2,26
+DeepSeek-V3.2-Exp,27
+DeepSeek Coder 1.3B,28
+DeepSeek Coder 33B,29
+DeepSeek Coder 6.7B,30
+Dolly 2.0-12b,31
+Falcon-180B,32
+Falcon-40B,33
+Falcon-7B,34
+Falcon 2 11B,35
+Gemini 1.0 Pro,36
+Gemini 1.5 Flash (May 2024),37
+Gemini 1.5 Flash (Sep 2024),38
+Gemini 1.5 Pro,39
+Gemini 2.0 Flash,40
+Gemini 2.0 Flash Thinking (Jan 2025),41
+Gemini 2.0 Pro,42
+Gemini 2.5 Flash (Apr 2025),43
+Gemini 2.5 Flash (Jun 2025),44
+Gemini 2.5 Flash (May 2025),45
+Gemini 2.5 Flash (Sep 2025),46
+Gemini 2.5 Pro (Jun 2025),47
+Gemini 2.5 Pro (Mar 2025),48
+Gemini 2.5 Pro (May 2025),49
+Gemini 3 Flash,50
+Gemini 3 Pro,51
+Gemma 2 27B,52
+Gemma 2 9B,53
+Gemma 2B,54
+Gemma 3 27B,55
+Gemma 7B,56
+GLM-4.7,57
+GPT-3.5 Turbo,58
+GPT-4 (Jun 2023),59
+GPT-4 (Mar 2023),60
+GPT-4 Turbo (Apr 2024),61
+GPT-4.1,62
+GPT-4.1 mini,63
+GPT-4.1 nano,64
+GPT-4.5,65
+GPT-4o (Aug 2024),66
+GPT-4o (May 2024),67
+GPT-4o (Nov 2024),68
+GPT-4o mini,69
+GPT-5,70
+GPT-5 mini,71
+GPT-5 nano,72
+GPT-5 Pro,73
+GPT-5.1,74
+GPT-5.2,75
+gpt-oss-120b,76
+Grok-2,77
+Grok-3 mini,78
+Grok 3,79
+Grok 4,80
+INTELLECT-1,81
+Kimi K2,82
+Kimi K2 Thinking,83
+Kimi K2.5,84
+LLaMA-13B,85
+LLaMA-33B,86
+LLaMA-65B,87
+LLaMA-7B,88
+Llama 2-13B,89
+Llama 2-34B,90
+Llama 2-70B,91
+Llama 2-7B,92
+Llama 3-70B,93
+Llama 3-8B,94
+Llama 3.1-405B,95
+Llama 3.1-70B,96
+Llama 3.1-8B,97
+Llama 3.2 90B,98
+Llama 3.3 70B,99
+Llama 4 Maverick,100
+Llama 4 Scout,101
+Mistral 7B,102
+Mistral Large,103
+Mistral Large 2,104
+Mistral Medium 3,105
+Mistral NeMo,106
+Mixtral 8x22B,107
+Mixtral 8x7B,108
+MPT-30B,109
+MPT-7B,110
+Nemotron-4 15B,111
+o1,112
+o1-mini,113
+o1-preview,114
+o3,115
+o3-mini,116
+o3-pro,117
+o4-mini,118
+Phi-1.5,119
+Phi-2,120
+phi-3-medium 14B,121
+phi-3-mini 3.8B,122
+phi-3-small 7.4B,123
+Phi-4,124
+Qwen-14B,125
+Qwen-7B,126
+Qwen Plus,127
+Qwen2-72B,128
+Qwen2.5-72B,129
+Qwen2.5-Coder (1.5B),130
+Qwen2.5-Coder (32B),131
+Qwen2.5-Coder (7B),132
+Qwen2.5-Max,133
+Qwen3-235B-A22B,134
+Qwen3-235B-A22B-Thinking (Jul 2025),135
+Qwen3-Coder-480B-A35B,136
+Qwen3-Max,137
+Stable Beluga 2,138
+StarCoder 2 15B,139
+StarCoder 2 3B,140
+StarCoder 2 7B,141
+XGen-7B,142
+Yi-34B,143
+Yi 6B,144

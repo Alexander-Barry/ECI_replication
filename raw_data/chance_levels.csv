@@ -1,0 +1,13 @@
+benchmark,chance,n_choices,notes
+Winogrande,0.5,2,binary choice
+PIQA,0.5,2,binary choice
+ANLI,0.333333,3,3-way NLI (entailment/neutral/contradiction)
+HellaSwag,0.25,4,4-choice
+ARC AI2,0.25,4,4-choice
+ScienceQA,0.25,4,4-choice
+OpenBookQA,0.25,4,4-choice
+MMLU,0.25,4,4-choice
+GPQA diamond,0.25,4,4-choice
+BBH,0.25,4,mostly 4-choice tasks
+SimpleBench,0.166667,6,6-choice
+VideoMME,0.25,4,4-choice
